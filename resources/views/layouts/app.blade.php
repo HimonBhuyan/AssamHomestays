@@ -17,6 +17,17 @@
 </head>
 
 <body>
+  <!-- ================= LOADING SCREEN ================= -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="page-loader-inner">
+      <div class="page-loader-logo">
+        <span class="brand-icon"><i data-lucide="mountain-snow"></i></span>
+        <span class="brand-text">Assam <strong>Homestays</strong></span>
+      </div>
+      <div class="page-loader-bar"><span></span></div>
+    </div>
+  </div>
+
   <!-- ================= NAVBAR ================= -->
   <header class="navbar" id="navbar">
     <div class="container navbar-inner">
@@ -178,6 +189,15 @@
         setTimeout(() => toast.classList.remove("show"), 3500);
       }
     });
+  </script>
+  <script>
+    (function () {
+      const loader = document.getElementById('pageLoader');
+      if (!loader) return;
+      const hideLoader = () => loader.classList.add('hidden');
+      window.addEventListener('load', () => setTimeout(hideLoader, 250));
+      setTimeout(hideLoader, 2000);
+    })();
   </script>
   @stack('scripts')
 </body>
