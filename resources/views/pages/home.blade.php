@@ -3,8 +3,6 @@
 @section('content')
   <!-- Hero Section -->
   <section class="hero">
-    <div class="hero-bg">
-      <img src="{{ asset('assets/images/hero-assam.jpg') }}" alt="Assam Homestay overlooking tea gardens" />
     <div class="hero-bg hero-carousel" id="heroCarousel">
       <img src="{{ asset('assets/images/hero-assam.jpg') }}" alt="Assam Tea Garden Homestay" class="hero-slide active" />
       <img src="{{ asset('assets/images/stay-brahmaputra.jpg') }}" alt="Brahmaputra River Sunset Stay" class="hero-slide" />
