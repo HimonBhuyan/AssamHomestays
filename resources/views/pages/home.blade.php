@@ -48,7 +48,8 @@
           <i data-lucide="calendar"></i>
           <div>
             <label for="heroCheckIn">Check-in</label>
-            <input type="date" id="heroCheckIn" name="checkin" />
+            <input type="text" id="heroCheckIn" name="checkin" placeholder="Add date"
+              onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'" />
           </div>
         </div>
         <div class="search-divider"></div>
@@ -56,7 +57,8 @@
           <i data-lucide="calendar"></i>
           <div>
             <label for="heroCheckOut">Check-out</label>
-            <input type="date" id="heroCheckOut" name="checkout" />
+            <input type="text" id="heroCheckOut" name="checkout" placeholder="Add date"
+              onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'" />
           </div>
         </div>
         <div class="search-divider"></div>
