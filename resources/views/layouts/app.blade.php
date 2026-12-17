@@ -20,10 +20,12 @@
   <!-- ================= LOADING SCREEN ================= -->
   <div class="page-loader" id="pageLoader" aria-hidden="true">
     <div class="page-loader-inner">
-      <div class="page-loader-logo">
+      <div class="page-loader-emblem">
+        <span class="loader-ring"></span>
         <span class="brand-icon"><i data-lucide="mountain-snow"></i></span>
-        <span class="brand-text">Assam <strong>Homestays</strong></span>
       </div>
+      <div class="page-loader-title">Assam <strong>Homestays</strong></div>
+      <div class="page-loader-tagline">Tea Gardens · River Islands · Warm Hosts</div>
       <div class="page-loader-bar"><span></span></div>
     </div>
   </div>
