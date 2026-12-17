@@ -11,7 +11,7 @@
   </section>
 
   <section class="section">
-    <div class="container" style="display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:start;">
+    <div class="container host-grid">
       <div>
         <h2 style="font-family:var(--font-serif);font-size:1.8rem;margin-bottom:12px;">How Verification Works</h2>
         <p style="color:var(--text-muted);margin-bottom:24px;">We verify every property to ensure authentic Assamese hospitality, safety, and direct host connections.</p>

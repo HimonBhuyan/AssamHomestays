@@ -75,7 +75,7 @@
         <!-- Reviews -->
         <section id="tab-reviews" class="tab-panel" style="display:none;margin-bottom:36px;">
           <h3 style="margin-bottom:16px;">Guest Reviews (★ {{ $stay['rating'] }})</h3>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+          <div class="detail-2col-grid">
             <div class="testimonial-card">
               <div class="testimonial-stars">★★★★★</div>
               <p>"Spotless rooms, serene surroundings, and the home-cooked Assamese thali was the highlight of our trip."</p>

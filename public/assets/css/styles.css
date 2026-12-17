@@ -1698,4 +1698,23 @@ button {
   .detail-gallery img:not(.gallery-main) { display: none; }
   .footer-grid { grid-template-columns: 1fr; }
   .dash-properties-grid { grid-template-columns: 1fr; }
+  .host-grid { grid-template-columns: 1fr; }
+  .detail-2col-grid { grid-template-columns: 1fr; }
+}
+
+.host-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.detail-2col-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .host-grid, .detail-2col-grid { grid-template-columns: 1fr; }
 }

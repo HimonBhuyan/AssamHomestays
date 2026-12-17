@@ -12,7 +12,7 @@
 
   <section class="section">
     <div class="container">
-      <div class="stays-grid" style="grid-template-columns: repeat(3, 1fr);">
+      <div class="stays-grid">
         @foreach($experiences as $idx => $exp)
           <article class="stay-card reveal-up delay-{{ $idx % 4 }}">
             <div class="stay-img-wrap">

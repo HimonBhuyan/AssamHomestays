@@ -12,7 +12,7 @@
 
   <section class="section">
     <div class="container">
-      <div class="features-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 48px;">
+      <div class="features-grid" style="margin-bottom: 48px;">
         <div class="feature-item reveal-up">
           <div class="feature-icon"><i data-lucide="search"></i></div>
           <h4>1. Discover &amp; Filter</h4>
