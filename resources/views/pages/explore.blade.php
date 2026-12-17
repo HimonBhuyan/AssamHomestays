@@ -21,7 +21,8 @@
           <i data-lucide="calendar"></i>
           <div>
             <label for="exploreCheckIn">Check-in</label>
-            <input type="date" id="exploreCheckIn" name="checkin" />
+            <input type="text" id="exploreCheckIn" name="checkin" placeholder="Add date"
+              onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'" />
           </div>
         </div>
         <div class="search-divider"></div>
@@ -29,7 +30,8 @@
           <i data-lucide="calendar"></i>
           <div>
             <label for="exploreCheckOut">Check-out</label>
-            <input type="date" id="exploreCheckOut" name="checkout" />
+            <input type="text" id="exploreCheckOut" name="checkout" placeholder="Add date"
+              onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'" />
           </div>
         </div>
         <button type="submit" class="btn btn-primary search-submit">
